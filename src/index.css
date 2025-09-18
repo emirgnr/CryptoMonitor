@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+* {
+  scrollbar-width: thin;
+}
+::selection {
+  background: rgba(77, 163, 255, 0.25);
+  color: #e8f0f6;
+}
+
+/* Card */
+.card {
+  @apply bg-card/80 border border-white/5 rounded-2xl shadow-soft backdrop-blur-sm;
+}
+.badge {
+  @apply text-muted border border-white/10 rounded-md px-2 py-0.5 text-xs;
+}
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-[#0f141b] px-4 h-10 text-sm text-text hover:bg-white/5 transition;
+}
+.btn-primary {
+  @apply border-accent/40 bg-accent/10 hover:bg-accent/20;
+}
+.btn-ghost {
+  @apply border-white/5 bg-transparent hover:bg-white/5;
+}
+.input,
+.select {
+  @apply h-10 rounded-xl bg-[#0f141b] border border-white/10 px-3 text-sm text-text outline-none focus:ring-2 focus:ring-accent/40;
+}
+.label {
+  @apply text-xs text-muted mb-1;
+}
+.kbd {
+  @apply font-mono bg-[#0a0f14] border border-white/20 border-b-2 rounded px-1.5 py-0.5 text-[11px];
+}
+.pill {
+  @apply text-xs px-2 py-0.5 rounded-full border border-white/20;
+}
+
+/* ===== Light theme overrides ===== */
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="light"] body {
+  background: #f7fafc;
+  color: #1f2937;
+}
+:root[data-theme="light"] .card {
+  background: rgba(255, 255, 255, 0.95);
+  border-color: rgba(0, 0, 0, 0.08);
+  color: #1f2937;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+}
+:root[data-theme="light"] .btn {
+  color: #111827;
+  border-color: rgba(0, 0, 0, 0.12);
+  background: rgba(0, 0, 0, 0.02);
+}
+:root[data-theme="light"] .btn-ghost {
+  background: transparent;
+}
+:root[data-theme="light"] .btn-primary {
+  background: rgba(77, 163, 255, 0.15);
+  border-color: rgba(77, 163, 255, 0.4);
+}
+:root[data-theme="light"] .input,
+:root[data-theme="light"] .select {
+  background: #ffffff;
+  color: #111827;
+  border-color: rgba(0, 0, 0, 0.12);
+}
+:root[data-theme="light"] .badge {
+  color: #475569;
+  border-color: rgba(0, 0, 0, 0.12);
+  background: rgba(148, 163, 184, 0.18);
+}
+:root[data-theme="light"] .text-muted {
+  color: #667085 !important;
+}
+:root[data-theme="light"] .pill {
+  color: #1f2937;
+  border-color: rgba(0, 0, 0, 0.12);
+  background: rgba(15, 23, 42, 0.06);
+}
+:root[data-theme="light"] .kbd {
+  background: #f1f5f9;
+  color: #1f2937;
+  border-color: rgba(15, 23, 42, 0.2);
+}
+:root[data-theme="light"] .control-subbar {
+  color: #1f2937;
+}
+
+/* Controls subbar (auto refresh row) */
+.control-subbar {
+  background: rgba(255, 255, 255, 0.04);
+}
+:root[data-theme="light"] .control-subbar {
+  background: rgba(0, 0, 0, 0.04);
+}
